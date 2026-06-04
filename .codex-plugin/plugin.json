@@ -1,0 +1,35 @@
+{
+  "name": "code-review-mcp",
+  "version": "0.1.0",
+  "description": "Global MCP plugin for Codex-powered Git diff review and Feishu notifications.",
+  "author": {
+    "name": "Local developer"
+  },
+  "repository": "http://120.46.81.3:8090/devops/code-review",
+  "license": "ISC",
+  "keywords": [
+    "code-review",
+    "mcp",
+    "codex",
+    "git",
+    "feishu"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Code Review MCP",
+    "shortDescription": "Review Git diffs with Codex and notify Feishu.",
+    "longDescription": "Provides global MCP tools that collect Git diff metadata, run Codex CLI against the requested repository changes, produce a concise Chinese code review, and optionally send the result to a Feishu custom bot webhook.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Review this repo's latest Git changes",
+      "Collect diff stats for a base and head SHA",
+      "Send a Codex code review summary to Feishu"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

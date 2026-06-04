@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "codeReview": {
+      "title": "Code Review MCP",
+      "description": "Review Git changes with Codex CLI and optionally send Feishu interactive cards.",
+      "cwd": ".",
+      "command": "node",
+      "args": [
+        "./mcp/server.cjs",
+        "--stdio"
+      ]
+    }
+  }
+}

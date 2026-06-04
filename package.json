@@ -1,0 +1,14 @@
+{
+  "name": "code-review-mcp",
+  "version": "0.1.0",
+  "description": "Global MCP plugin for Codex-powered code review",
+  "main": "mcp/server.cjs",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check mcp/server.cjs"
+  },
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  }
+}
